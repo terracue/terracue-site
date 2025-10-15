@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terracue — Permaculture Meets AI</title>
+  <meta name="description" content="Terracue ist ein entstehendes Projekt an der Schnittstelle von Permakultur & KI. Technik, die die Erde verändert. Bleib dran." />
+  <link rel="canonical" href="https://terracue.org/" />
+  <meta property="og:title" content="Terracue — Technik, die die Erde verändert" />
+  <meta property="og:description" content="Permaculture Meets AI. Ein neues Projekt entsteht. Bleib dran." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://terracue.org/" />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root{
+      --bg1:#0b1020;
+      --bg2:#0f2a1a;
+      --accent:#8ef3c5;
+      --text:#e6f6ef;
+      --muted:#b9c9c1;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;color:var(--text);background:radial-gradient(1200px 800px at 10% 10%,rgba(142,243,197,.06),transparent 55%), radial-gradient(900px 600px at 90% 80%,rgba(142,243,197,.08),transparent 50%), linear-gradient(160deg,var(--bg1),var(--bg2));}
+    .wrap{min-height:100dvh;display:grid;place-items:center}
+    .card{max-width:960px;width:100%;padding:clamp(1.25rem,2.5vw,2.5rem);text-align:center;border-radius:1.25rem;background:rgba(15, 23, 42, .35);backdrop-filter:saturate(140%) blur(12px);box-shadow:0 10px 40px rgba(0,0,0,.35), inset 0 0 0 1px rgba(142,243,197,.12)}
+    h1{margin:.25rem 0 0;font-size:clamp(2rem,6vw,4rem);line-height:1.05}
+    .accent{background:linear-gradient(90deg,var(--accent),#b9ffd9);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{margin:.85rem auto 1.5rem;max-width:70ch;color:var(--muted);font-size:clamp(1rem,2.4vw,1.175rem);line-height:1.55}
+    .cta{display:inline-flex;align-items:center;gap:.6rem;border:1px solid rgba(142,243,197,.45);color:var(--text);text-decoration:none;padding:.85rem 1.1rem;border-radius:.9rem;font-weight:600;transition:all .2s ease}
+    .cta:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(142,243,197,.18);border-color:rgba(142,243,197,.75)}
+    footer{position:fixed;inset:auto 0 0 0;display:flex;justify-content:center;padding:.9rem;font-size:.85rem;color:var(--muted);background:linear-gradient(0deg,rgba(11,16,32,.6),transparent)}
+    footer a{color:var(--muted);text-decoration:none}
+    footer a:hover{color:var(--text)}
+    .fade{opacity:0;transform:translateY(6px);animation:fade .8s .1s ease forwards}
+    .fade2{opacity:0;transform:translateY(8px);animation:fade .9s .25s ease forwards}
+    .fade3{opacity:0;transform:translateY(10px);animation:fade 1s .45s ease forwards}
+    @keyframes fade{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="fade">Terracue — Permaculture Meets AI</div>
+      <h1 class="fade2">Technik, die die <span class="accent">Erde verändert</span>.</h1>
+      <p class="sub fade3">Ein neues Projekt entsteht. Wir verbinden Permakultur mit künstlicher Intelligenz — damit aus Daten wieder Böden werden und Landschaften heilen.<br><strong>Die Seite ist im Aufbau.</strong> Bleib dran.</p>
+      <p><a class="cta" href="https://at.linkedin.com/in/patrick-baumann-0555b9303" target="_blank" rel="noopener">Kontaktiere mich!</a></p>
+    </section>
+  </main>
+  <footer>
+    © <span id="y"></span> Terracue ·  <a href="/legal.html"> Impressum & Datenschutz</a>
+  </footer>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
